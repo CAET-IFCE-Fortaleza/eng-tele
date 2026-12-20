@@ -1,5 +1,9 @@
 # Microcontroladores e Microprocessadores
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 6º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 6 |
 | **Pré-requisitos** | [Eletrônica Digital](../../s01/eletronica-digital/), [Introdução à Programação](../../s02/introducao-a-programacao/) |
 | **É pré-requisito de** | [Projeto de Controle Discreto](../../optativas/projeto-de-controle-discreto/), [Sistemas Embarcados](../../optativas/sistemas-embarcados/) |
+
+## Sobre a disciplina
+
+Arquitetura e programação de um microcontrolador comercial: GPIO, UART, timers, SPI, I2C, conversor A/D, interrupções e DMA, com aplicações práticas.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Anaxagoras Maia Girao |
+| **Turma** | `20262.01503.6M` (6º período, manhã) |
+| **Salas** | SEMB |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

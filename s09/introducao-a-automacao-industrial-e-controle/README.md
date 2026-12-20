@@ -1,5 +1,9 @@
 # Introdução à Automação Industrial e Controle
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 9º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Sinais e Sistemas de Comunicação](../../s06/sinais-e-sistemas-de-comunicacao/) |
 | **É pré-requisito de** | [Projeto de Controle Discreto](../../optativas/projeto-de-controle-discreto/) |
+
+## Sobre a disciplina
+
+Introdução a sistemas de controle: propriedades e análise de sistemas, lugar geométrico das raízes, controle discreto e projeto de controladores.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Clauson Sales do Nascimento Rios |
+| **Turma** | `20262.01503.9M` (9º período, manhã) |
+| **Salas** | SEMB |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

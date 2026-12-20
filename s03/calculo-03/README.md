@@ -1,5 +1,9 @@
 # Cálculo III
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 3º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Cálculo II](../../s02/calculo-02/) |
 | **É pré-requisito de** | [Eletromagnetismo Básico](../../s04/eletromagnetismo-basico/) |
+
+## Sobre a disciplina
+
+Cálculo de várias variáveis: derivadas parciais, integrais múltiplas, séries e cálculo vetorial. Prepara diretamente para Eletromagnetismo Básico.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Francisco Antonio Martins da Costa |
+| **Turma** | `20262.01503.3M` (3º período, manhã) |
+| **Salas** | BC 27 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

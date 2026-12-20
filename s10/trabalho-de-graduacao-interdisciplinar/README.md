@@ -1,5 +1,9 @@
 # Trabalho de Graduação Interdisciplinar (TGI)
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 10º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | [Eletromagnetismo Aplicado](../../s05/eletromagnetismo-aplicado/), [Redes de Computadores II](../../s05/redes-de-computadores-02/), [Processamento Digital de Sinais](../../s07/processamento-digital-de-sinais/), [Metodologia Científica e Tecnológica](../../s09/metodologia-cientifica-e-tecnologica/) |
+
+## Sobre a disciplina
+
+Disciplina de fechamento do curso: escolha do tema, elaboração da monografia segundo as normas ABNT e apresentação. Veja também a pasta de TCC e estágio.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Janaina de Vasconcelos Cruz |
+| **Turma** | `20262.01503.10M` (10º período, manhã) |
+| **Salas** | Lab. Rádio |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

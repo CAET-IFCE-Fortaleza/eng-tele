@@ -1,5 +1,9 @@
 # Projeto de Sistemas de Rádio Enlace
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 8º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 80 h |
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Antenas](../../s07/antenas/) |
+
+## Sobre a disciplina
+
+Projeto de enlaces de rádio: dB e afins, mecanismos de propagação, faixas de frequência, refração, zonas de Fresnel, perdas e desvanecimento, até o dimensionamento de um enlace.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Clauson Sales do Nascimento Rios |
+| **Turma** | `20262.01503.8M` (8º período, manhã) |
+| **Salas** | Lab. Rádio |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

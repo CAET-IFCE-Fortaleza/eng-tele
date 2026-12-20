@@ -1,5 +1,9 @@
 # Telefonia Digital
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Optativa · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,16 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Redes de Computadores I](../../s04/redes-de-computadores-01/) |
 | **É pré-requisito de** | [Redes de Telecomunicações](../redes-de-telecomunicacoes/) |
+
+## Sobre a disciplina
+
+O sistema telefônico por dentro: PCM, centrais e comutadores digitais, sinalização, redes de transporte, teoria de tráfego e projeto de sistema telefônico.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+Sem turma regular no [horário de 2026.2](../../grade/horarios-2026.2.md). Confira a oferta no Q-Acadêmico ou com a coordenação.
+<!-- oferta:fim -->
 
 ## Ementa
 

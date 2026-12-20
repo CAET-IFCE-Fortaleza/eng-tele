@@ -1,5 +1,9 @@
 # Laboratório de Sistemas de Comunicação
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 7º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | [Sinais e Sistemas de Comunicação](../../s06/sinais-e-sistemas-de-comunicacao/) |
+
+## Sobre a disciplina
+
+Parte prática de comunicações analógicas: moduladores e demoduladores AM e FM, circuitos de RF, potência, ganho e relação sinal-ruído.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Regis Cristiano Pinheiro Marques |
+| **Turma** | `20262.01503.7M` (7º período, manhã) |
+| **Salas** | Lab. Rádio |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

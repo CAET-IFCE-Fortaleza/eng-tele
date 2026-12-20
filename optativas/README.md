@@ -1,5 +1,9 @@
 # Optativas
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 Disciplinas optativas da matriz 2018.2. Elas podem ser cursadas quando os pré-requisitos estiverem cumpridos; a coluna "Período sugerido" é só a posição em que aparecem na matriz.
 
 A oferta muda a cada semestre: confira no Q-Acadêmico e com a coordenação.
@@ -34,6 +38,14 @@ A oferta muda a cada semestre: confira no Q-Acadêmico e com a coordenação.
 | [Sistemas Distribuídos](sistemas-distribuidos/) | `01.503.70` | 40 h | 10º | [Redes de Computadores I](../s04/redes-de-computadores-01/), [Introdução à Programação](../s02/introducao-a-programacao/) |
 | [Sistemas Embarcados](sistemas-embarcados/) | `01.503.69` | 120 h | 10º | [Microcontroladores e Microprocessadores](../s06/microcontroladores-e-microprocessadores/) |
 | [Óptica Não Linear](optica-nao-linear/) | `01.503.50` | 80 h | 10º | [Comunicação Óptica](../s07/comunicacao-optica/) |
+
+<!-- professores:inicio -->
+## Professores em 2026.2
+
+| Disciplina | Professor(es) | Salas |
+|---|---|---|
+| [Empreendedorismo](empreendedorismo/) | Carlos Alexandre Azevedo Queiroz | BC 22 |
+<!-- professores:fim -->
 
 ---
 

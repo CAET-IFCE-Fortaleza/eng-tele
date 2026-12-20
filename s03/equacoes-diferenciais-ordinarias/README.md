@@ -1,5 +1,9 @@
 # Equações Diferenciais Ordinárias
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 3º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 80 h |
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Cálculo II](../../s02/calculo-02/) |
+
+## Sobre a disciplina
+
+EDOs de 1ª e 2ª ordem, soluções por séries, transformada de Laplace e sistemas no plano. A Laplace volta com força em Sinais e Sistemas e em Controle.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | José Murilo de Oliveira |
+| **Turma** | `20262.01503.3M` (3º período, manhã) |
+| **Salas** | BC 27 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

@@ -1,5 +1,9 @@
 # Mecânica Geral
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 2º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | Nenhum |
 | **É pré-requisito de** | [Ondulatória e Óptica](../../s03/ondulatoria-e-optica/), [Ciência dos Materiais](../../optativas/ciencia-dos-materiais/), [Termodinâmica](../../optativas/termodinamica/), [Mecânica dos Fluidos](../../optativas/mecanica-dos-fluidos/) |
+
+## Sobre a disciplina
+
+Física clássica com cálculo: medidas e unidades, vetores, cinemática e dinâmica do ponto material, trabalho e energia, entre outros temas da mecânica.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Jose Gomes Ribeiro Filho<br>Stanley Primo Ferreira |
+| **Turma** | `20262.01503.2M` (2º período, manhã) |
+| **Salas** | BC 18, BC 25 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

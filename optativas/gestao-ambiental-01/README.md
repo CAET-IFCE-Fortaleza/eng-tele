@@ -1,5 +1,9 @@
 # Gestão Ambiental I
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Optativa · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,16 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | Nenhum |
+
+## Sobre a disciplina
+
+Meio ambiente e desenvolvimento: fontes poluidoras, licenciamento ambiental e avaliação de impactos.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+Sem turma regular no [horário de 2026.2](../../grade/horarios-2026.2.md). Confira a oferta no Q-Acadêmico ou com a coordenação.
+<!-- oferta:fim -->
 
 ## Ementa
 

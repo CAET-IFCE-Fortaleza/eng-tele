@@ -1,5 +1,9 @@
 # Laboratório de Circuitos CA
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 4º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 2 |
 | **Pré-requisitos** | [Circuitos CC](../../s03/circuitos-cc/), [Laboratório de Circuitos CC](../../s03/laboratorio-de-circuitos-cc/) |
 | **É pré-requisito de** | [Laboratório de Eletrônica Analógica](../../s05/laboratorio-de-eletronica-analogica/) |
+
+## Sobre a disciplina
+
+Parte prática de Circuitos CA: uso dos instrumentos de medida e verificação experimental das leis da eletricidade em corrente alternada.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Clauson Sales do Nascimento Rios |
+| **Turma** | `20262.01503.4M` (4º período, manhã) |
+| **Salas** | ELET |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

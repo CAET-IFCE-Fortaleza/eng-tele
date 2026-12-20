@@ -1,5 +1,9 @@
 # Cálculo Numérico
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 4º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Cálculo I](../../s01/calculo-01/), [Introdução à Programação](../../s02/introducao-a-programacao/) |
 | **É pré-requisito de** | [Eletromagnetismo Aplicado](../../s05/eletromagnetismo-aplicado/) |
+
+## Sobre a disciplina
+
+Métodos numéricos para resolver no computador o que não tem solução analítica fácil: erros, sistemas lineares, raízes de equações, interpolação, integração numérica e EDOs.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Francisco Jose Alves de Aquino |
+| **Turma** | `20262.01503.4M` (4º período, manhã) |
+| **Salas** | BC 23, LMC4 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

@@ -1,5 +1,9 @@
 # Redes de Computadores I
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 4º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Eletrônica Digital](../../s01/eletronica-digital/) |
 | **É pré-requisito de** | [Redes de Computadores II](../../s05/redes-de-computadores-02/), [Gerência de Redes de Computadores](../../s06/gerencia-de-redes-de-computadores/), [Redes Móveis](../../s09/redes-moveis/), [Segurança de Redes de Computadores](../../s09/seguranca-de-redes-de-computadores/), [Administração de Sistemas Operacionais](../../optativas/administracao-de-sistemas-operacionais/), [Sistemas Distribuídos](../../optativas/sistemas-distribuidos/), [Telefonia Digital](../../optativas/telefonia-digital/) |
+
+## Sobre a disciplina
+
+Como a Internet funciona, camada por camada: aplicação (HTTP, DNS, e-mail), transporte (TCP/UDP), rede (IP, sub-redes) e enlace (Ethernet, Wi-Fi), com bastante prática em ferramentas como Wireshark e configuração de switches e roteadores.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Fernando Parente Garcia |
+| **Turma** | `20262.01503.4M` (4º período, manhã) |
+| **Salas** | LMC2, Lab. Redes 2 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

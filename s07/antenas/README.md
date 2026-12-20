@@ -1,5 +1,9 @@
 # Antenas
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 7º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Guias e Ondas](../../s06/guias-e-ondas/) |
 | **É pré-requisito de** | [Projeto de Sistemas de Rádio Enlace](../../s08/projeto-de-sistemas-de-radio-enlace/), [Comunicação por Satélite](../../s08/comunicacao-por-satelite/) |
+
+## Sobre a disciplina
+
+Fundamentos de antenas e seus tipos: filamentares, arranjos, corneta, microfita, refletoras, antenas inteligentes, de banda larga e fractais.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Clauson Sales do Nascimento Rios |
+| **Turma** | `20262.01503.7M` (7º período, manhã) |
+| **Salas** | LMC1, Lab. Rádio |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

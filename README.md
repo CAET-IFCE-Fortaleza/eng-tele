@@ -1,8 +1,31 @@
 # 📡 eng-tele: Engenharia de Telecomunicações · IFCE Fortaleza
 
-Repositório colaborativo de materiais de estudo do **Bacharelado em Engenharia de Telecomunicações do IFCE, Campus Fortaleza**, mantido pelo **CAET** (Centro Acadêmico de Engenharia de Telecomunicações).
+> 📅 **Atualizado em 2026.2.** Professores, turmas e salas de cada disciplina são do semestre letivo 2026.2.
 
-Aqui ficam resumos, listas de exercícios, provas antigas (com autorização) e dicas de cada disciplina, organizados por semestre. Tudo é feito por estudantes, para estudantes.
+Repositório colaborativo de materiais de estudo do **Bacharelado em Engenharia de Telecomunicações do IFCE, Campus Fortaleza**, mantido pelo **CAET (Centro Acadêmico de Engenharia de Telecomunicações)**.
+
+Aqui ficam, para cada disciplina do curso e organizados por semestre:
+
+- **o que é a disciplina**: código, carga horária, pré-requisitos, ementa e bibliografia do PUD oficial;
+- **quem está dando a disciplina agora**, com turma e salas do semestre atual;
+- **materiais de estudo** enviados pelos próprios alunos: resumos, listas de exercícios, provas antigas (com autorização do professor) e dicas de quem já cursou.
+
+Tudo é feito por estudantes, para estudantes. **Qualquer pessoa pode sugerir material**, mesmo sem ser membro do CAET: veja [como contribuir](#como-contribuir).
+
+## Sobre o CAET
+
+O **CAET** é o centro acadêmico do curso de Engenharia de Telecomunicações do IFCE Fortaleza, a entidade que representa os estudantes do curso junto à coordenação e ao campus. Além deste repositório, o CAET organiza eventos, acolhe calouros e leva as demandas dos alunos à coordenação.
+
+## Links úteis
+
+| | |
+|---|---|
+| 🌐 Site do CAET | [link a definir] |
+| 📒 Notion do CAET | [caet-fortaleza.notion.site](https://caet-fortaleza.notion.site/4920957e26884afa84746bfe5e4d3cf9?v=33a980b857ef80548478000c124bcdad) |
+| 📸 Instagram | [@caet_ifce](https://instagram.com/caet_ifce) |
+| ✉️ E-mail | [caet@fortaleza.ifce.edu.br](mailto:caet@fortaleza.ifce.edu.br) |
+| 🎓 Página do curso | [Engenharia de Telecomunicações no portal do IFCE](https://portal.ifce.edu.br/cursos/fortaleza-engenharia-de-telecomunicacoes/) |
+| 📄 Documentos oficiais | [Matriz curricular](https://portal.ifce.edu.br/documents/4742/) · [PUDs (ementas)](https://portal.ifce.edu.br/documents/14677/) · [PPC](https://portal.ifce.edu.br/documents/4747/) · [Horários 2026.2](https://portal.ifce.edu.br/documents/25402/) |
 
 ## Como navegar
 
@@ -10,7 +33,7 @@ Aqui ficam resumos, listas de exercícios, provas antigas (com autorização) e 
 eng-tele/
 ├── s01/ … s10/          ← disciplinas obrigatórias, por semestre da matriz
 │   └── calculo-01/
-│       ├── README.md     ← código, carga horária, pré-requisitos, ementa e bibliografia
+│       ├── README.md     ← sobre a disciplina, professor atual, ementa e bibliografia
 │       ├── resumos/
 │       ├── listas/
 │       ├── provas-antigas/
@@ -51,19 +74,17 @@ Os nomes de pasta seguem o padrão `sNN/nome-da-disciplina`, sem acentos, com n�
 
 ## Como contribuir
 
-Qualquer estudante pode mandar material. O passo a passo (pelo navegador mesmo, sem precisar instalar nada) está no **[guia de contribuição](CONTRIBUTING.md)**.
+Qualquer estudante pode mandar material, **mesmo sem ser membro do CAET ou da organização no GitHub**. O passo a passo (pelo navegador, sem instalar nada) está no **[guia de contribuição](CONTRIBUTING.md)**.
 
 Resumindo:
-1. Escolha a pasta da disciplina.
-2. Envie o arquivo pelo botão **Add file → Upload files** do GitHub.
-3. Abra um pull request; alguém do CAET revisa e aprova.
+1. Crie uma conta gratuita no GitHub, se ainda não tiver.
+2. Entre na pasta da disciplina e clique em **Add file → Upload files**.
+3. Clique em **Propose changes** e depois em **Create pull request**. O GitHub cria automaticamente uma cópia sua do repositório (um *fork*) para isso.
+4. Um administrador do CAET revisa. Se estiver tudo certo, ele aprova e o material entra no repositório.
 
-Não tem conta no GitHub ou não quer mexer nisso? Mande o material para o CAET que a gente sobe por você.
+Nada entra direto na branch principal: **todo envio passa por revisão** de um administrador antes de ser publicado.
 
-## Contato
-
-- Instagram: [@caet_ifce](https://instagram.com/caet_ifce)
-- E-mail: caet@fortaleza.ifce.edu.br
+Não tem conta no GitHub ou não quer mexer nisso? Mande o material para o CAET pelo [Instagram](https://instagram.com/caet_ifce) ou pelo [e-mail](mailto:caet@fortaleza.ifce.edu.br) que a gente sobe por você.
 
 ## Licença
 

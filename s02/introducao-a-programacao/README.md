@@ -1,5 +1,9 @@
 # Introdução à Programação
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 2º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 6 |
 | **Pré-requisitos** | Nenhum |
 | **É pré-requisito de** | [Cálculo Numérico](../../s04/calculo-numerico/), [Microcontroladores e Microprocessadores](../../s06/microcontroladores-e-microprocessadores/), [Inteligência Computacional](../../optativas/inteligencia-computacional/), [Sistemas Distribuídos](../../optativas/sistemas-distribuidos/), [Programação Orientada a Objetos](../../optativas/programacao-orientada-a-objetos/) |
+
+## Sobre a disciplina
+
+Primeira disciplina de programação: algoritmos, estruturas de controle, vetores, funções, recursividade, ponteiros, alocação dinâmica, structs e arquivos. É pré-requisito de várias optativas de computação.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Esdras Ferreira Sales Junior<br>Reinaldo Bezerra Braga |
+| **Turma** | `20262.01503.2M` (2º período, manhã) |
+| **Salas** | LMC1, LMC3 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 
