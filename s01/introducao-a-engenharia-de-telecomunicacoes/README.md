@@ -23,7 +23,7 @@ Primeiro contato com o curso e a profissão: o que faz um engenheiro de telecomu
 
 | | |
 |---|---|
-| **Professor(es)** | Jorge Fredericson de Macedo Costa da… (nome cortado no documento) |
+| **Professor(es)** | Jorge Fredericson |
 | **Turma** | `20262.01503.1M` (1º período, manhã) |
 | **Salas** | BC 26 |
 

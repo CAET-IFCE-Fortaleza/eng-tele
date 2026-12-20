@@ -20,8 +20,7 @@ O **CAET** é o centro acadêmico do curso de Engenharia de Telecomunicações d
 
 | | |
 |---|---|
-| 🌐 Site do CAET | [link a definir] |
-| 📒 Notion do CAET | [caet-fortaleza.notion.site](https://caet-fortaleza.notion.site/4920957e26884afa84746bfe5e4d3cf9?v=33a980b857ef80548478000c124bcdad) |
+| 🌐 Site do CAET (Notion) | [caet-fortaleza.notion.site](https://caet-fortaleza.notion.site/4920957e26884afa84746bfe5e4d3cf9?v=33a980b857ef80548478000c124bcdad) |
 | 📸 Instagram | [@caet_ifce](https://instagram.com/caet_ifce) |
 | ✉️ E-mail | [caet@fortaleza.ifce.edu.br](mailto:caet@fortaleza.ifce.edu.br) |
 | 🎓 Página do curso | [Engenharia de Telecomunicações no portal do IFCE](https://portal.ifce.edu.br/cursos/fortaleza-engenharia-de-telecomunicacoes/) |

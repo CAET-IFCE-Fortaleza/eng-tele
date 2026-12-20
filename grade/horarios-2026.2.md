@@ -11,7 +11,7 @@ Aulas da manhã: 7h30–9h30 e 10h–12h. Laboratórios e TCC/TGI podem ter aula
 | Cálculo I (CAL I) | Wellington Lúcio Bezerra | BC 26 |
 | Eletrônica Digital (ELDI) | Joao Batista Bezerra Frota; Sandro Cesar Silveira Jucá | LMC1, SEMB, ELET |
 | Ética e Filosofia (ET.FIL) | Jose Bento de Freitas | BC 22 |
-| Introdução à Eng. de Telecomunicações (IENGTEL) | Jorge Fredericson de Macedo Costa da… (nome cortado no documento) | BC 26 |
+| Introdução à Eng. de Telecomunicações (IENGTEL) | Jorge Fredericson | BC 26 |
 | Química Geral (QG) | Francisco de Assis Rocha da Silva; Geraldo Fernando Gonçalves de Freitas | BC 22, BC 25, BC 26 |
 
 ## 2º período (20262.01503.2M)
