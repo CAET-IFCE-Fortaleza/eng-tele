@@ -1,5 +1,9 @@
 # Cálculo II
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 2º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Cálculo I](../../s01/calculo-01/) |
 | **É pré-requisito de** | [Cálculo III](../../s03/calculo-03/), [Equações Diferenciais Ordinárias](../../s03/equacoes-diferenciais-ordinarias/) |
+
+## Sobre a disciplina
+
+Continuação de Cálculo I, centrada em integrais: integral definida, funções transcendentes e trigonométricas, técnicas de integração e formas indeterminadas.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Aluísio Cabral de Lima |
+| **Turma** | `20262.01503.2M` (2º período, manhã) |
+| **Salas** | BC 25 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

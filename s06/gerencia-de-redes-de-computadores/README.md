@@ -1,5 +1,9 @@
 # Gerência de Redes de Computadores
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 6º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | [Redes de Computadores I](../../s04/redes-de-computadores-01/) |
+
+## Sobre a disciplina
+
+Como monitorar e gerenciar redes: conceitos de gerência, SNMP, RMON e tendências da área.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Moacyr Regys Simoes Moreira |
+| **Turma** | `20262.01503.6M` (6º período, manhã) |
+| **Salas** | Lab. Redes 2 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

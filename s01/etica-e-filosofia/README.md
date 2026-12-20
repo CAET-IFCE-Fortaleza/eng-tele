@@ -1,5 +1,9 @@
 # Ética e Filosofia
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 1º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | Nenhum |
+
+## Sobre a disciplina
+
+Disciplina de formação humana que discute razão, verdade, ciência, ética e ideologia, e como isso se relaciona com a atuação do engenheiro.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Jose Bento de Freitas |
+| **Turma** | `20262.01503.1M` (1º período, manhã) |
+| **Salas** | BC 22 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

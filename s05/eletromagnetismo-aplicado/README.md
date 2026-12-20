@@ -1,5 +1,9 @@
 # Eletromagnetismo Aplicado
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 5º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Eletromagnetismo Básico](../../s04/eletromagnetismo-basico/), [Cálculo Numérico](../../s04/calculo-numerico/) |
 | **É pré-requisito de** | [Guias e Ondas](../../s06/guias-e-ondas/), [Trabalho de Graduação Interdisciplinar (TGI)](../../s10/trabalho-de-graduacao-interdisciplinar/), [Materiais e Dispositivos Optoeletrônicos](../../optativas/materiais-e-dispositivos-optoeletronicos/), [Física Moderna e Quântica](../../optativas/fisica-moderna-e-quantica/) |
+
+## Sobre a disciplina
+
+Eletromagnetismo com cálculo vetorial: equações de Maxwell na forma diferencial, condições de contorno, energia e potência eletromagnética e ondas eletromagnéticas. Base para Guias e Ondas e Antenas.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Nizomar de Sousa Gonçalves |
+| **Turma** | `20262.01503.5M` (5º período, manhã) |
+| **Salas** | BC 24 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

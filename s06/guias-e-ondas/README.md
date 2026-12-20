@@ -1,5 +1,9 @@
 # Guias e Ondas
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 6º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Eletromagnetismo Aplicado](../../s05/eletromagnetismo-aplicado/) |
 | **É pré-requisito de** | [Antenas](../../s07/antenas/), [Comunicação Óptica](../../s07/comunicacao-optica/) |
+
+## Sobre a disciplina
+
+Propagação guiada: reflexão e transmissão de ondas planas, linhas de transmissão, guias de onda retangulares e cilíndricos e cavidades ressonantes.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Fabio Alencar Mendonça |
+| **Turma** | `20262.01503.6M` (6º período, manhã) |
+| **Salas** | Lab. Comutação |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

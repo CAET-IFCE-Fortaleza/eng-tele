@@ -1,5 +1,9 @@
 # Inovação Tecnológica
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 10º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | Nenhum |
+
+## Sobre a disciplina
+
+Gestão da inovação: modelos de inovação, tecnologia e competitividade, propriedade industrial, incentivos governamentais e inovação sustentável.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Andre Luiz Carneiro de Araujo |
+| **Turma** | `20262.01503.10M` (10º período, manhã) |
+| **Salas** | BC 27 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

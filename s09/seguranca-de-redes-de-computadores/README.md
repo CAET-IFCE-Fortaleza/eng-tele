@@ -1,5 +1,9 @@
 # Segurança de Redes de Computadores
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 9º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 80 h (40 h teóricas + 40 h práticas) |
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Redes de Computadores I](../../s04/redes-de-computadores-01/) |
+
+## Sobre a disciplina
+
+Conceitos de segurança da informação em redes: criptografia, autenticação, funções de hash e serviços de segurança.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Nídia Glória da Silva Campos |
+| **Turma** | `20262.01503.9M` (9º período, manhã) |
+| **Salas** | Lab. Redes 2, LMC3 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

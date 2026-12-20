@@ -1,5 +1,9 @@
 # Economia para Engenharia
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 7º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | Nenhum |
+
+## Sobre a disciplina
+
+Noções de economia para engenheiros: método das ciências econômicas, microeconomia e macroeconomia.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | José Aureliano Arruda Ximenes de Lima |
+| **Turma** | `20262.01503.7M` (7º período, manhã) |
+| **Salas** | BC 23 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

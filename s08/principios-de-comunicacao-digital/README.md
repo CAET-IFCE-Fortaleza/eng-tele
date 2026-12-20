@@ -1,5 +1,9 @@
 # Princípios de Comunicação Digital
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 8º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 80 h |
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Sinais e Sistemas de Comunicação](../../s06/sinais-e-sistemas-de-comunicacao/) |
+
+## Sobre a disciplina
+
+Comunicação digital: processos estocásticos, modulações digitais, receptores ótimos em canal AWGN, desempenho, canais com banda limitada e espalhamento espectral.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Francisco Jose Alves de Aquino |
+| **Turma** | `20262.01503.8M` (8º período, manhã) |
+| **Salas** | BC 26, LMC4 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

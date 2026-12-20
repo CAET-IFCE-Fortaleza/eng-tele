@@ -1,5 +1,9 @@
 # Circuitos CA
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 4º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Circuitos CC](../../s03/circuitos-cc/) |
 | **É pré-requisito de** | [Eletrônica Analógica I](../../s05/eletronica-analogica-01/), [Laboratório de Eletrônica Analógica](../../s05/laboratorio-de-eletronica-analogica/), [Sinais e Sistemas de Comunicação](../../s06/sinais-e-sistemas-de-comunicacao/) |
+
+## Sobre a disciplina
+
+Circuitos em corrente alternada: senoides, fasores, impedância, análise de circuitos RLC, potência complexa, teoremas de rede, parâmetros Z, Y e H, ressonância e transformadores.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | José Eduardo Souza Bastos |
+| **Turma** | `20262.01503.4M` (4º período, manhã) |
+| **Salas** | BC 26 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 
