@@ -22,7 +22,7 @@ Disciplinas obrigatórias do 1º semestre na matriz 2018.2. Total: **360 h**.
 | [Cálculo I](calculo-01/) | Wellington Lúcio Bezerra | BC 26 |
 | [Eletrônica Digital](eletronica-digital/) | Joao Batista Bezerra Frota<br>Sandro Cesar Silveira Jucá | LMC1, SEMB, ELET |
 | [Ética e Filosofia](etica-e-filosofia/) | Jose Bento de Freitas | BC 22 |
-| [Introdução à Engenharia de Telecomunicações](introducao-a-engenharia-de-telecomunicacoes/) | Jorge Fredericson de Macedo Costa da… (nome cortado no documento) | BC 26 |
+| [Introdução à Engenharia de Telecomunicações](introducao-a-engenharia-de-telecomunicacoes/) | Jorge Fredericson | BC 26 |
 | [Química Geral](quimica-geral/) | Francisco de Assis Rocha da Silva<br>Geraldo Fernando Gonçalves de Freitas | BC 22, BC 25, BC 26 |
 <!-- professores:fim -->
 
