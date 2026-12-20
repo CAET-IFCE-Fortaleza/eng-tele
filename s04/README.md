@@ -1,5 +1,9 @@
 # 4º semestre
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 Disciplinas obrigatórias do 4º semestre na matriz 2018.2. Total: **360 h**.
 
 | Disciplina | Código | CH | Pré-requisitos |
@@ -9,6 +13,18 @@ Disciplinas obrigatórias do 4º semestre na matriz 2018.2. Total: **360 h**.
 | [Redes de Computadores I](redes-de-computadores-01/) | `01.503.17` | 80 h | [Eletrônica Digital](../s01/eletronica-digital/) |
 | [Circuitos CA](circuitos-ca/) | `01.503.18` | 80 h | [Circuitos CC](../s03/circuitos-cc/) |
 | [Laboratório de Circuitos CA](laboratorio-de-circuitos-ca/) | `01.503.19` | 40 h | [Circuitos CC](../s03/circuitos-cc/), [Laboratório de Circuitos CC](../s03/laboratorio-de-circuitos-cc/) |
+
+<!-- professores:inicio -->
+## Professores em 2026.2
+
+| Disciplina | Professor(es) | Salas |
+|---|---|---|
+| [Cálculo Numérico](calculo-numerico/) | Francisco Jose Alves de Aquino | BC 23, LMC4 |
+| [Circuitos CA](circuitos-ca/) | José Eduardo Souza Bastos | BC 26 |
+| [Eletromagnetismo Básico](eletromagnetismo-basico/) | Francisco Alexandre de Oliveira Feitosa | BC 23 |
+| [Laboratório de Circuitos CA](laboratorio-de-circuitos-ca/) | Clauson Sales do Nascimento Rios | ELET |
+| [Redes de Computadores I](redes-de-computadores-01/) | Fernando Parente Garcia | LMC2, Lab. Redes 2 |
+<!-- professores:fim -->
 
 ## Dicas gerais do semestre
 

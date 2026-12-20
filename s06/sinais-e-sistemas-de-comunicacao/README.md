@@ -1,5 +1,9 @@
 # Sinais e Sistemas de Comunicação
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 6º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Circuitos CA](../../s04/circuitos-ca/) |
 | **É pré-requisito de** | [Processamento Digital de Sinais](../../s07/processamento-digital-de-sinais/), [Laboratório de Sistemas de Comunicação](../../s07/laboratorio-de-sistemas-de-comunicacao/), [Princípios de Comunicação Digital](../../s08/principios-de-comunicacao-digital/), [Introdução à Automação Industrial e Controle](../../s09/introducao-a-automacao-industrial-e-controle/), [Gestão de Telecomunicações](../../optativas/gestao-de-telecomunicacoes/) |
+
+## Sobre a disciplina
+
+Sinais e sistemas lineares, séries e transformada de Fourier, análise espectral, modulações AM e FM, transformada de Laplace e projeto de filtros. É a porta de entrada da parte de comunicações do curso.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Regis Cristiano Pinheiro Marques |
+| **Turma** | `20262.01503.6M` (6º período, manhã) |
+| **Salas** | LMC2, BC 25 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

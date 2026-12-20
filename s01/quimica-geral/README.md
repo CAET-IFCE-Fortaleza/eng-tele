@@ -1,5 +1,9 @@
 # Química Geral
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 1º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | Nenhum |
 | **É pré-requisito de** | [Ciência dos Materiais](../../optativas/ciencia-dos-materiais/) |
+
+## Sobre a disciplina
+
+Química com foco em engenharia: modelo atômico, ligações, estequiometria, ácidos e bases, materiais (metais, semicondutores, cerâmicas, polímeros) e eletroquímica, com parte prática em laboratório.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Francisco de Assis Rocha da Silva<br>Geraldo Fernando Gonçalves de Freitas |
+| **Turma** | `20262.01503.1M` (1º período, manhã) |
+| **Salas** | BC 22, BC 25, BC 26 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

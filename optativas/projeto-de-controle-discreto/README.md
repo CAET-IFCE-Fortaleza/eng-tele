@@ -1,5 +1,9 @@
 # Projeto de Controle Discreto
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Optativa · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,16 @@
 | **Carga horária** | 80 h |
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Microcontroladores e Microprocessadores](../../s06/microcontroladores-e-microprocessadores/), [Processamento Digital de Sinais](../../s07/processamento-digital-de-sinais/), [Introdução à Automação Industrial e Controle](../../s09/introducao-a-automacao-industrial-e-controle/) |
+
+## Sobre a disciplina
+
+Disciplina de projeto: montar um sistema de controle completo (sensor, condicionamento, controlador e atuador), juntando eletrônica, controle e programação.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+Sem turma regular no [horário de 2026.2](../../grade/horarios-2026.2.md). Confira a oferta no Q-Acadêmico ou com a coordenação.
+<!-- oferta:fim -->
 
 ## Ementa
 

@@ -1,5 +1,9 @@
 # Comunicação por Satélite
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 8º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 80 h |
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Antenas](../../s07/antenas/) |
+
+## Sobre a disciplina
+
+Sistemas de comunicação via satélite: estação terrena, enlace, órbitas baixa e média, satélites para comunicações móveis e sistemas de banda ultralarga (UWB).
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Manoel Henrique Bezerra Junior |
+| **Turma** | `20262.01503.8M` (8º período, manhã) |
+| **Salas** | Lab. Comutação |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

@@ -1,5 +1,9 @@
 # Eletrônica Digital
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 1º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 6 |
 | **Pré-requisitos** | Nenhum |
 | **É pré-requisito de** | [Redes de Computadores I](../../s04/redes-de-computadores-01/), [Microcontroladores e Microprocessadores](../../s06/microcontroladores-e-microprocessadores/) |
+
+## Sobre a disciplina
+
+Apresenta o mundo digital: sistemas de numeração, álgebra booleana, portas lógicas e circuitos combinacionais e sequenciais, chegando a projetos e linguagem de descrição de hardware. Com 120 h, é uma das mais pesadas do 1º semestre e abre caminho para Redes I e Microcontroladores.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Joao Batista Bezerra Frota<br>Sandro Cesar Silveira Jucá |
+| **Turma** | `20262.01503.1M` (1º período, manhã) |
+| **Salas** | LMC1, SEMB, ELET |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

@@ -1,5 +1,9 @@
 # Higiene e Segurança do Trabalho (HST)
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 8º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | Nenhum |
+
+## Sobre a disciplina
+
+Segurança do trabalho na prática: acidentes e doenças profissionais, avaliação de riscos, EPI e EPC, normas e legislação.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Riamburgo Gomes de Carvalho Neto |
+| **Turma** | `20262.01503.8M` (8º período, manhã) |
+| **Salas** | BDI 302 (Bloco Didático) |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 
