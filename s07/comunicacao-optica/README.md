@@ -1,5 +1,9 @@
 # Comunicação Óptica
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 7º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Guias e Ondas](../../s06/guias-e-ondas/) |
 | **É pré-requisito de** | [Redes Ópticas](../../optativas/redes-opticas/), [Óptica Não Linear](../../optativas/optica-nao-linear/) |
+
+## Sobre a disciplina
+
+Sistemas de fibra óptica: fibras, lasers, detectores, amplificadores, conectores, moduladores, WDM, dimensionamento de enlaces e medidas.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Manoel Henrique Bezerra Junior |
+| **Turma** | `20262.01503.7M` (7º período, manhã) |
+| **Salas** | Lab. Comutação, Lab. Redes 1 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

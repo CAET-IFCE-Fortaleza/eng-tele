@@ -1,5 +1,9 @@
 # Álgebra Linear
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 2º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 80 h |
 | **Créditos** | 4 |
 | **Pré-requisitos** | Nenhum |
+
+## Sobre a disciplina
+
+Matrizes, sistemas lineares, determinantes, vetores, espaços vetoriais e transformações lineares. É ferramenta usada o curso inteiro, de circuitos a processamento de sinais.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Aluísio Cabral de Lima |
+| **Turma** | `20262.01503.2M` (2º período, manhã) |
+| **Salas** | BC 25 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

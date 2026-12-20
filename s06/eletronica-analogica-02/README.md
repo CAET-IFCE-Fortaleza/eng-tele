@@ -1,5 +1,9 @@
 # Eletrônica Analógica II
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 6º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 80 h (40 h teóricas + 40 h práticas) |
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Eletrônica Analógica I](../../s05/eletronica-analogica-01/) |
+
+## Sobre a disciplina
+
+Transistores de efeito de campo (JFET e MOSFET), amplificadores operacionais, filtros ativos e osciladores.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Manoel Benedito da Cunha Morais |
+| **Turma** | `20262.01503.6M` (6º período, manhã) |
+| **Salas** | LMC4, BC 24 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

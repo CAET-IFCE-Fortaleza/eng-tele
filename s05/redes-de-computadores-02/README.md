@@ -1,5 +1,9 @@
 # Redes de Computadores II
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 5º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Redes de Computadores I](../../s04/redes-de-computadores-01/) |
 | **É pré-requisito de** | [Trabalho de Graduação Interdisciplinar (TGI)](../../s10/trabalho-de-graduacao-interdisciplinar/) |
+
+## Sobre a disciplina
+
+Continuação de Redes I focada em roteamento: IPv4 e IPv6, rotas estáticas, VLANs, RIP, OSPF, BGP e multicast.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Nídia Glória da Silva Campos |
+| **Turma** | `20262.01503.5M` (5º período, manhã) |
+| **Salas** | Lab. Redes 2 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

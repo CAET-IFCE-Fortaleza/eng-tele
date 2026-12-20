@@ -47,20 +47,55 @@ Formatos preferidos: **PDF** para documentos, **Markdown** (`.md`) para texto, e
 
 ## Como enviar (pelo navegador)
 
-1. Crie uma conta gratuita no [GitHub](https://github.com/signup), se ainda não tiver.
+Você **não precisa ser membro do CAET** nem da organização no GitHub. Basta ter uma conta.
+
+1. Crie uma conta gratuita no [GitHub](https://github.com/signup), se ainda não tiver, e entre nela.
 2. Entre na pasta da disciplina e depois na subpasta certa (ex.: `listas/`).
 3. Clique em **Add file → Upload files** e arraste os arquivos.
-4. Em "Commit changes", escreva uma descrição curta (ex.: *Adiciona lista 2 de Redes I resolvida*).
-5. Selecione **Create a new branch … and start a pull request** e confirme.
-6. Pronto! Alguém do CAET revisa e aprova. Se faltar algo, comentamos no próprio pull request.
+4. Embaixo, escreva uma descrição curta (ex.: *Adiciona lista 2 de Redes I resolvida*).
+5. Clique em **Propose changes**. O GitHub cria sozinho uma cópia do repositório na sua conta (um *fork*) com os seus arquivos.
+6. Na tela seguinte, clique em **Create pull request**, preencha o checklist e confirme.
+7. Pronto! Um administrador do CAET revisa. Se faltar algo, comentamos no próprio pull request; você pode corrigir enviando mais arquivos pelo mesmo caminho.
 
-Para **dicas**, abra o `dicas.md` da disciplina, clique no ícone de lápis ✏️, escreva e siga os mesmos passos 4 a 6.
+Para **dicas**, abra o `dicas.md` da disciplina, clique no ícone de lápis ✏️, escreva e siga os mesmos passos 4 a 7.
+
+> Se você já for membro da organização, em vez de **Propose changes** aparece a opção **Create a new branch for this commit and start a pull request**. Use ela: mesmo membros não conseguem gravar direto na `main`.
+
+### O que acontece depois
+
+- A branch `main` é protegida: **nada entra sem um pull request aprovado** por um administrador.
+- O administrador confere se o arquivo está na pasta certa, com o nome no padrão, e se pode ser publicado (sem livros escaneados, sem dados pessoais, provas só com autorização).
+- Aprovado, o pull request é incorporado e o material aparece na página da disciplina.
 
 ## Corrigir informações
 
 Achou um erro na ementa, na bibliografia ou nos pré-requisitos? [Abra uma issue de correção](https://github.com/CAET-IFCE-Fortaleza/eng-tele/issues/new?template=correcao.yml) ou edite o README da disciplina e mande um pull request.
 
 Quer pedir material de alguma disciplina? [Abra um pedido](https://github.com/CAET-IFCE-Fortaleza/eng-tele/issues/new?template=pedido-material.yml).
+
+## Para administradores do CAET
+
+### Revisando pull requests
+
+1. Abra a aba **Pull requests** e escolha um.
+2. Em **Files changed**, confira o conteúdo e o checklist acima.
+3. Clique em **Review changes → Approve** (ou **Request changes** explicando o que falta).
+4. Com a aprovação, clique em **Squash and merge**.
+
+### Virada de semestre
+
+No começo de cada semestre letivo (ex.: 2027.1):
+
+1. Baixe o horário oficial no [portal do IFCE](https://portal.ifce.edu.br/cursos/fortaleza-engenharia-de-telecomunicacoes/) e crie `grade/horarios-2027.1.md` no mesmo formato de `grade/horarios-2026.2.md` (não apague o antigo).
+2. Rode, na raiz do repositório:
+
+   ```
+   python3 scripts/atualizar_semestre.py 2027.1
+   ```
+
+   O script troca o selo "Página atualizada em …" e a seção "Em 2027.1" (professores, turma, salas) de todas as disciplinas, e as tabelas de professores dos semestres e das optativas. O resto das páginas não é alterado. No fim ele lista as turmas que não achou pasta correspondente.
+3. Atualize à mão o selo do [README principal](README.md) e o link "Horários" na seção de links.
+4. Mande tudo num pull request.
 
 ## Licença
 

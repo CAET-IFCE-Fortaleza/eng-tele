@@ -1,5 +1,9 @@
 # Metodologia Científica e Tecnológica
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 9º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 2 |
 | **Pré-requisitos** | Nenhum |
 | **É pré-requisito de** | [Trabalho de Graduação Interdisciplinar (TGI)](../../s10/trabalho-de-graduacao-interdisciplinar/) |
+
+## Sobre a disciplina
+
+Como fazer pesquisa: ciência e tecnologia, conhecimento científico e como estruturar um projeto de pesquisa ou inovação. Prepara para o TGI.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | José Aureliano Arruda Ximenes de Lima |
+| **Turma** | `20262.01503.9M` (9º período, manhã) |
+| **Salas** | BC 24 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

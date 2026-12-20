@@ -1,5 +1,9 @@
 # Laboratório de Eletrônica Analógica
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 5º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | [Circuitos CA](../../s04/circuitos-ca/), [Laboratório de Circuitos CA](../../s04/laboratorio-de-circuitos-ca/) |
+
+## Sobre a disciplina
+
+Parte prática de Eletrônica Analógica I: osciloscópio, fontes e simuladores, montando circuitos com diodos, retificadores e amplificadores com TBJ.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Manoel Henrique Bezerra Junior |
+| **Turma** | `20262.01503.5M` (5º período, manhã) |
+| **Salas** | ELET |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

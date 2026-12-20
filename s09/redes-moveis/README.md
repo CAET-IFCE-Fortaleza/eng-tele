@@ -1,5 +1,9 @@
 # Redes Móveis
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 9º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 80 h |
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Redes de Computadores I](../../s04/redes-de-computadores-01/) |
+
+## Sobre a disciplina
+
+Comunicação sem fio e redes celulares: conceito celular, capacidade, modelos de propagação, WiMAX, RFID e Bluetooth.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Moacyr Regys Simoes Moreira |
+| **Turma** | `20262.01503.9M` (9º período, manhã) |
+| **Salas** | Lab. Redes 1 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

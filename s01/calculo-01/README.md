@@ -1,5 +1,9 @@
 # Cálculo I
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 1º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | Nenhum |
 | **É pré-requisito de** | [Cálculo II](../../s02/calculo-02/), [Cálculo Numérico](../../s04/calculo-numerico/) |
+
+## Sobre a disciplina
+
+Primeira disciplina de matemática do curso: funções, limites, derivadas e uma introdução à integral. É a base de toda a sequência de Cálculo, EDO e Cálculo Numérico.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Wellington Lúcio Bezerra |
+| **Turma** | `20262.01503.1M` (1º período, manhã) |
+| **Salas** | BC 26 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

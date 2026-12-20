@@ -1,5 +1,9 @@
 # Processamento Digital de Sinais
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 7º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 6 |
 | **Pré-requisitos** | [Sinais e Sistemas de Comunicação](../../s06/sinais-e-sistemas-de-comunicacao/) |
 | **É pré-requisito de** | [Trabalho de Graduação Interdisciplinar (TGI)](../../s10/trabalho-de-graduacao-interdisciplinar/), [Projeto de Sistemas Multimídia](../../optativas/projeto-de-sistemas-multimidia/), [Projeto de Rádio Definido por Software](../../optativas/projeto-de-radio-definido-por-software/), [Projeto de Controle Discreto](../../optativas/projeto-de-controle-discreto/), [Visão Computacional](../../optativas/visao-computacional/) |
+
+## Sobre a disciplina
+
+Sinais e sistemas em tempo discreto: DFT, transformada Z, conversão analógico-digital e projeto de filtros digitais. Pré-requisito de várias optativas.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Ricardo Rodrigues de Araujo |
+| **Turma** | `20262.01503.7M` (7º período, manhã) |
+| **Salas** | BC 23, LMC2 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

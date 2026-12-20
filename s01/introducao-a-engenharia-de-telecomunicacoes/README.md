@@ -1,5 +1,9 @@
 # Introdução à Engenharia de Telecomunicações
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 1º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,22 @@
 | **Carga horária** | 40 h |
 | **Créditos** | 2 |
 | **Pré-requisitos** | Nenhum |
+
+## Sobre a disciplina
+
+Primeiro contato com o curso e a profissão: o que faz um engenheiro de telecomunicações, como funcionam ensino, pesquisa e extensão no IFCE, e noções de inovação e empreendedorismo, com palestras sobre tecnologias atuais.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Jorge Fredericson de Macedo Costa da… (nome cortado no documento) |
+| **Turma** | `20262.01503.1M` (1º período, manhã) |
+| **Salas** | BC 26 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

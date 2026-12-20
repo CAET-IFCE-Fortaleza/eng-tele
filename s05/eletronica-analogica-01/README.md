@@ -1,5 +1,9 @@
 # Eletrônica Analógica I
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 5º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Circuitos CA](../../s04/circuitos-ca/) |
 | **É pré-requisito de** | [Eletrônica Analógica II](../../s06/eletronica-analogica-02/) |
+
+## Sobre a disciplina
+
+Física dos semicondutores, diodos e transistores bipolares (TBJ): polarização e amplificadores.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Manoel Benedito da Cunha Morais |
+| **Turma** | `20262.01503.5M` (5º período, manhã) |
+| **Salas** | BC 24 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 

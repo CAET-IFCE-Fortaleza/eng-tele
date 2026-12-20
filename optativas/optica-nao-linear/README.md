@@ -1,5 +1,9 @@
 # Óptica Não Linear
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Optativa · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -9,6 +13,16 @@
 | **Carga horária** | 80 h |
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Comunicação Óptica](../../s07/comunicacao-optica/) |
+
+## Sobre a disciplina
+
+Óptica além do regime linear: susceptibilidade não linear, equações de onda e o tratamento quântico da susceptibilidade.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+Sem turma regular no [horário de 2026.2](../../grade/horarios-2026.2.md). Confira a oferta no Q-Acadêmico ou com a coordenação.
+<!-- oferta:fim -->
 
 ## Ementa
 

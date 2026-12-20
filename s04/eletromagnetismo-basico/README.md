@@ -1,5 +1,9 @@
 # Eletromagnetismo Básico
 
+<!-- semestre:inicio -->
+> 📅 **Página atualizada em 2026.2.** Professores e turmas mudam a cada semestre: confira o [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- semestre:fim -->
+
 > Obrigatória, 4º semestre · Bacharelado em Engenharia de Telecomunicações · IFCE Campus Fortaleza
 
 | | |
@@ -10,6 +14,22 @@
 | **Créditos** | 4 |
 | **Pré-requisitos** | [Ondulatória e Óptica](../../s03/ondulatoria-e-optica/), [Cálculo III](../../s03/calculo-03/) |
 | **É pré-requisito de** | [Eletromagnetismo Aplicado](../../s05/eletromagnetismo-aplicado/) |
+
+## Sobre a disciplina
+
+Física do eletromagnetismo: campo e potencial elétrico, lei de Gauss, capacitores, corrente, campo magnético, leis de Ampère e Faraday, chegando às equações de Maxwell.
+
+<!-- oferta:inicio -->
+## Em 2026.2
+
+| | |
+|---|---|
+| **Professor(es)** | Francisco Alexandre de Oliveira Feitosa |
+| **Turma** | `20262.01503.4M` (4º período, manhã) |
+| **Salas** | BC 23 |
+
+Dias e horários: [horário de 2026.2](../../grade/horarios-2026.2.md).
+<!-- oferta:fim -->
 
 ## Ementa
 
